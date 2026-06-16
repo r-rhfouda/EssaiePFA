@@ -10,9 +10,9 @@
 | Backend | FastAPI (Python 3.11+) |
 | Base de données | PostgreSQL via Supabase |
 | Auth + Storage | Supabase Auth + Supabase Storage |
-| Agent triage | Claude API (claude-sonnet-4-6) |
-| Transcription audio | OpenAI Whisper API |
-| Résumé IA | Claude API (claude-sonnet-4-6) |
+| Agent triage | Groq |
+| Transcription audio | Groq |
+| Résumé IA | Groq |
 | Calendrier | Google Calendar API |
 | Temps réel | Supabase Realtime |
 
